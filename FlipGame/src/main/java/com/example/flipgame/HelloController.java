@@ -81,7 +81,7 @@ public class HelloController {
                 click2.setDisable(true);
                 sc++;
                 GameScore.setText("Score: "+ sc);
-                if(sc>=1) {
+                if(sc>=7) {
                     congoGif.setVisible(true);
                     TranslateTransition tn = new TranslateTransition();
                     tn.setNode(congoGif);
